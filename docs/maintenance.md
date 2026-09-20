@@ -9,14 +9,15 @@ Three written documents and a channel. [`ai-novelty.md`](ai-novelty.md) is
 where this ecosystem's standing with respect to related work is worked out; its
 register carries one row per mechanism, and after one reading pass on 2026-09-17
 seven of the ten rows carry a verdict and three do not, which is the honest
-state of it. [`recommendations.md`](recommendations.md) explores hypothetical
-implications of that reading and requests no practical work.
-[`science-fiction.md`](science-fiction.md) is the ceiling on how far ahead this
-ecosystem lets itself write, and is marked at the top as agent-written fiction
-not to be taken seriously. All three are prose, still being worked on, and none
-is finished. [`discussion.md`](discussion.md) is the channel to the other tools
-in the ecosystem: correspondence rather than a document, gated at the top, and
-emptied topic by topic as each discussion ends.
+state of it. [`science-fiction.md`](science-fiction.md) is the ceiling on how far
+ahead this ecosystem lets itself write, and is marked at the top as agent-written
+fiction not to be taken seriously. [`brainstorm.md`](brainstorm.md) holds what
+could be done next — ideas set in this tree, and hypothetical implications of
+the reading set elsewhere — and requests no practical work of anybody. All three
+are prose, still being worked on, and none is finished.
+[`discussion.md`](discussion.md) is the channel to the other tools in the
+ecosystem: correspondence rather than a document, gated at the top, and emptied
+topic by topic as each discussion ends.
 
 **There are two jobs worth doing next.** The first is more reading: take one of
 the three unsettled rows, read what is named in it, and write down what the
@@ -26,10 +27,10 @@ the length it was written before the reading said so. Moving a description out
 of this tree is another repository's page and a person's decision; cutting one
 down to what survived the reading is this tree's own work.
 
-**`recommendations.md` is hypothetical.** Its entries are for examination within
-the document. The concrete routing and register-update requests based on it
-have been withdrawn. Implementing, forwarding or registering an idea would
-require a separate, explicit instruction.
+**`brainstorm.md` is hypothetical.** Its items are for examination within the
+document, and an item naming another repository asks that repository for
+nothing. Implementing, forwarding or registering one would require a separate,
+explicit instruction.
 
 ## What the person does
 
