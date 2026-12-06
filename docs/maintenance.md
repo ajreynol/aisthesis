@@ -8,10 +8,11 @@ agent — this is the page to start on.** It is short, because the tree is.
 Three written documents and a channel. [`ai-novelty.md`](ai-novelty.md) is
 where this ecosystem's standing with respect to related work is worked out; its
 register carries one row per mechanism, and after one reading pass on 2026-09-17
-seven of the ten rows carry a verdict and three do not, which is the honest
-state of it. [`science-fiction.md`](science-fiction.md) is the ceiling on how far
-ahead this ecosystem lets itself write, and is marked at the top as agent-written
-fiction not to be taken seriously. [`brainstorm.md`](brainstorm.md) holds what
+seven of the ten rows carry a verdict and three do not, and the six downgraded
+rows are cut to what survived the reading. [`science-fiction.md`](science-fiction.md)
+is the ceiling on how far ahead this ecosystem lets itself write, and the
+account of what it does not research that kanon's laws point to; it is marked at
+the top as agent-written fiction whose prohibitions are the operative part. [`brainstorm.md`](brainstorm.md) holds what
 could be done next — ideas set in this tree, and hypothetical implications of
 the reading set elsewhere — and requests no practical work of anybody. All three
 are prose, still being worked on, and none is finished.
@@ -19,13 +20,13 @@ are prose, still being worked on, and none is finished.
 ecosystem: correspondence rather than a document, gated at the top, and emptied
 topic by topic as each discussion ends.
 
-**There are two jobs worth doing next.** The first is more reading: take one of
-the three unsettled rows, read what is named in it, and write down what the
-source actually says. **The second is the shortening the first pass skipped** —
-six rows describe ordinary practice in whole or in part, and each still runs at
-the length it was written before the reading said so. Moving a description out
-of this tree is another repository's page and a person's decision; cutting one
-down to what survived the reading is this tree's own work.
+**The job worth doing next is more reading**: take one of the three unsettled
+rows, read what is named in it, and write down what the source actually says.
+**The second job is keeping dated claims current.** Several pages describe
+other repositories with a *read* date beside the claim; when one of those trees
+moves, the claim is re-read and either rewritten with the new date or cut.
+Moving a description out of this tree is another repository's page and a
+person's decision.
 
 **`brainstorm.md` is hypothetical.** Its items are for examination within the
 document, and an item naming another repository asks that repository for
@@ -66,13 +67,13 @@ ever one where the checker's own build is green — read, not assumed, and the
 reading is written beside the pin.
 
 **A pin is one of two forms, and this repository has taken it deliberately.**
-The shared policy allows either a checker commit, which moves only when we move
-it, or a called workflow naming a policy contract, which fixes the obligations
-and lets the implementation change underneath. **We keep the pin.** This tree
-has no code, so bumping by hand costs a minute, and a build that cannot turn red
-without a commit here is worth more than that minute: a reader of a red build
-can conclude that something in *this* tree changed. *(kanon's joining section
-names both forms and holds that either satisfies the rule; read 2026-09-18.)*
+The shared policy recommends a called workflow naming a policy contract, which
+fixes the obligations and lets the implementation change underneath, and
+accepts a checker commit pin, which moves only when we move it. **We keep the
+pin.** This tree has no code, so bumping by hand costs a minute, and a build
+that cannot turn red without a commit here is worth more than that minute: a
+reader of a red build can conclude that something in *this* tree changed.
+*(kanon's `.github/workflows/` section; read 2026-12-06.)*
 
 **What a pin does not select is the policy text.** The contract versions the
 checker's requirements and explicitly not kanon's governance documents, so this

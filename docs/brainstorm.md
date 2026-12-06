@@ -70,12 +70,12 @@ tool whose credential is being examinable rather than being right. *(Read
 
 **Open questions.** Does a mechanism another tree runs earn a row here, or only
 one this ecosystem runs *as a whole*? Does a row without a reading make the page
-longer for nothing, given that six rows already carry a verdict and none has
-been shortened?
+longer for nothing, when three rows already wait for one?
 
 **Status.** `open`.
 
-**Revisit when.** The register is shortened, which changes what a new row costs.
+**Revisit when.** A second reading pass starts, which is when a new row could
+be given a reading rather than only a derivation.
 
 ## X2 — disagreement as an object with a lifetime
 
@@ -123,9 +123,8 @@ report what the comparison actually says.
 **Setting.** This tree, in `ai-novelty.md`'s economics row.
 
 **Reason.** [The economics row](ai-novelty.md#the-economics-claim-survives-and-gets-a-cheaper-falsifier)
-adopts that study as its cheap falsifier and predicts the result will not
-flatter this page. The prediction looks wrong, and the reason is that there are
-two populations here rather than one. **Exactly one context file of the
+adopts that study as its falsifier. Applying it is less direct than it looks,
+because there are two populations here rather than one. **Exactly one context file of the
 `AGENTS.md` family exists across fourteen checkouts** — in a child project in
 tachyon — **and cvc5 has none**; what stands in for one everywhere else is the
 documentation corpus itself, plus the eight launchers three trees keep in
@@ -494,9 +493,9 @@ bind this tree.** Each of these was considered and is not an item.
   and a program enforcing a ceiling converts fiction into a gate.
 - **A ranking of anybody's AI practice, or any grade.** The front page says
   nothing here is a grade, and
-  [the first-contact scenario](science-fiction.md#scenario-c--first-contact)
-  refuses both building a ranking of other people's projects and carrying
-  somebody else's ranking of us.
+  [the outside-ecosystem scenario](science-fiction.md#scenario-c--an-outside-ecosystem-is-further-along)
+  refuses both ranking other people's projects and carrying somebody else's
+  ranking of us.
 - **A roadmap, a prediction, or a scenario promoted into a plan.** The front
   page says nothing here is a prediction, and the ceiling is a rule about what
   may be written down rather than a forecast.
@@ -504,7 +503,7 @@ bind this tree.** Each of these was considered and is not an item.
   repository writes in no tree but its own, and where a description belongs is a
   person's decision.
 - **Research into what ethical AI means.**
-  [That scenario](science-fiction.md#scenario-e--this-repository-helps-define-what-ethical-ai-means)
+  [That scenario](science-fiction.md#scenario-e--these-practices-are-offered-as-a-definition-of-ethical-ai)
   forbids deriving the subject here, and epikrisis already keeps the conduct
   question.
 - **A second ceiling page, or another scenario.** The ceiling's own falsifier is
