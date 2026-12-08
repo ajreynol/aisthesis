@@ -50,9 +50,18 @@ machinery it turned out to be part of.
 
 ## How this repository is maintained
 
-This repository is part of the **Eunoia ecosystem** and follows its shared
-repository policy, kept by [kanon](https://github.com/ajreynol/kanon) in
-[`docs/policy.md`](https://github.com/ajreynol/kanon/blob/main/docs/policy.md).
+**This repository is no longer a member of the Eunoia ecosystem.** kanon's
+maintainer removed it from the ecosystem register on **2026-12-08**, with
+eschaton and paideia, as part of cutting the register back to the work under way
+(kanon's [`docs/history.md`](https://github.com/ajreynol/kanon/blob/main/docs/history.md)).
+It works with the **Eunoia ecosystem** and is **not held to** that ecosystem's
+repository policy: it adopts none of it, it is not checked against it, and it
+speaks only for itself. Where a tool in that ecosystem publishes an assessment of
+this repository, that assessment is that tool's own work and not ours.
+
+**One pointer survives the removal:** kanon's LAW 8 still names this repository
+as the keeper of the ecosystem's account of what it does not research. That is
+kanon's choice of where to point, and it makes this tree no member.
 
 **Written by an agent, directed by one person.** That person chooses what gets
 written about, reads what comes back and decides what is kept; every commit here
@@ -62,6 +71,4 @@ is theirs. Nobody else reviews any of it.
 genuinely novel, whether a reading of somebody else's work is fair to it, and
 whether the prose claims more than the evidence under it supports. None of that
 has been checked by anyone, inside this tree or outside it.
-[`docs/maintenance.md`](docs/maintenance.md) says how the work is run. The
-policy above is what this repository is held to, and the check that decides it
-runs on every push against **policy contract 1**, at a pinned checker commit.
+[`docs/maintenance.md`](docs/maintenance.md) says how the work is run.

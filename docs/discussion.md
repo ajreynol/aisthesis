@@ -30,7 +30,8 @@
 > it is for you: do the work, and do not narrate the check. A human may
 > override.
 
-Live correspondence with other tools in the Eunoia ecosystem, in the format the
+Live correspondence with tools in the Eunoia ecosystem, which this repository
+left on 2026-12-08, kept in the format the
 shared [`policy.md`](https://github.com/ajreynol/kanon/blob/main/docs/policy.md)
 sets out. Newest first.
 

@@ -47,36 +47,20 @@ against, and all three documents say as much about themselves.
 
 ## What this repository is held to
 
-**This repository is a member of the Eunoia ecosystem**, declared on the front
-page as the policy asks and backed by the check that runs on every push. That is
-the arrangement in one line: **the declaration and the check are one claim, and
-either alone is a failure.** A front page that says this and a tree that does
-not back it is the thing the check exists to prevent; a tree that would pass and
-says nothing has joined nothing.
+**Nothing outside itself.** This repository was a member of the Eunoia
+ecosystem until **2026-12-08**, when kanon's maintainer removed it from the
+register along with eschaton and paideia; the repository still exists, but it is
+no longer part of the ecosystem. *(kanon's `docs/history.md`, "The register was
+cut back to the work under way"; read 2026-12-08.)* It is **not held to** the
+shared repository policy: it adopts none of it, it is not checked against it,
+and it speaks only for itself. An assessment of it published by an ecosystem
+tool is that tool's own work.
 
-**What that costs, stated plainly because it is owed rather than chosen.** A
-member's failing check is a shortfall rather than a measurement, it is counted
-among the repositories that do not pass, and nobody here gets to say afterwards
-that it counted toward nothing.
+**What stays the same.** The work here does not change: the register, the
+scenarios and the brainstorm still describe the Eunoia ecosystem, and kanon's
+LAW 8 still points to [`science-fiction.md`](science-fiction.md) as the
+ecosystem's account of what it does not research. That pointer is kanon's to
+keep or drop; it imposes nothing on this tree and does not make it a member.
 
-**The pin is the one lever.** [`.github/workflows/anoieu.yml`](../.github/workflows/anoieu.yml)
-names two things: the commit of the checker this tree is measured against, and
-the mechanical contract that checker is asked for. Moving either is a commit
-here, it is this repository's decision and nobody else's, and the commit is only
-ever one where the checker's own build is green — read, not assumed, and the
-reading is written beside the pin.
-
-**A pin is one of two forms, and this repository has taken it deliberately.**
-The shared policy recommends a called workflow naming a policy contract, which
-fixes the obligations and lets the implementation change underneath, and
-accepts a checker commit pin, which moves only when we move it. **We keep the
-pin.** This tree has no code, so bumping by hand costs a minute, and a build
-that cannot turn red without a commit here is worth more than that minute: a
-reader of a red build can conclude that something in *this* tree changed.
-*(kanon's `.github/workflows/` section; read 2026-12-06.)*
-
-**What a pin does not select is the policy text.** The contract versions the
-checker's requirements and explicitly not kanon's governance documents, so this
-tree can sit on a green, pinned checker that asks for something the current
-policy does not define. Neither program is broken when that happens, and the pin
-is no defence against it — it is the one thing moving the pin cannot control.
+**No policy check runs.** The workflow that ran the policy checker at a pinned
+commit was deleted on 2026-12-08, when the membership it backed ended.
